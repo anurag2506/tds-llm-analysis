@@ -92,9 +92,3 @@ def extract_submit_url(page_text):
     cleaned_text = page_text.replace("\n", " ")
     match = re.search(pattern, cleaned_text)
     return match.group(1) if match else None
-
-
-if __name__ == "__main__":
-    import uvicorn
-
-    uvicorn.run(app, host="0.0.0.0", port=8000)
